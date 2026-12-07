@@ -66,7 +66,7 @@ The web app at <https://stepkie.github.io/MtgCsvHelper/> covers the common path.
 
 ### Console
 
-* Prerequisite: [.NET 10 SDK / Runtime](https://dotnet.microsoft.com/download/dotnet/10.0).
+* Prerequisite: [.NET 11 SDK / Runtime](https://dotnet.microsoft.com/download/dotnet/11.0).
 * Download a release zip from the [Releases tab](https://github.com/StepKie/MtgCsvHelper/releases), or build from source with `dotnet build MtgCsvHelper.slnx`.
 * Run `dotnet run --project MtgCsvHelper.Console` — `--help` lists all flags.
   * `--in` is optional; when omitted, the input format is auto-detected from each file's CSV header. Pass `--in MOXFIELD` (etc.) to skip detection.
