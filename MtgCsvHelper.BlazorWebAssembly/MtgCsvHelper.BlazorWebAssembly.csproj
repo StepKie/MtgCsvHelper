@@ -6,6 +6,8 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <NullabilityInfoContextSupport>true</NullabilityInfoContextSupport>
     <ServiceWorkerAssetsManifest>service-worker-assets.js</ServiceWorkerAssetsManifest>
+    <!-- BL0016: the JS interop calls go to our own index.html helper and window.open; no try/catch needed. -->
+    <NoWarn>$(NoWarn);BL0016</NoWarn>
     <!-- Version is set in Directory.Build.props at the repo root. -->
   </PropertyGroup>
   <PropertyGroup>

@@ -524,7 +524,6 @@
 		{
 			_isConverting = true;
 			Reset();
-			StateHasChanged();
 			await Task.Delay(1);
 
 			Stream csvStream = new MemoryStream();
@@ -585,7 +584,6 @@
 		finally
 		{
 			_isConverting = false;
-			StateHasChanged();
 		}
 	}
 
