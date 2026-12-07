@@ -6,6 +6,11 @@ Unreleased work targets the next minor version once a coherent feature set is re
 
 ## [Unreleased]
 
+### Changed
+
+- **Moved to .NET 11.** The console version now needs the [.NET 11 runtime](https://dotnet.microsoft.com/download/dotnet/11.0).
+The web app needs nothing new.
+
 ## [1.7.0] — 2026-10-07
 
 ### Added

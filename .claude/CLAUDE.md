@@ -11,7 +11,7 @@ Tool for converting Magic: The Gathering card collection CSV files between forma
 
 ## Tech Stack
 
-- .NET 10.0, C#
+- .NET 11.0, C# (SDK pinned in `global.json`)
 - Blazor WebAssembly for the web frontend
 - xUnit.v3 + AwesomeAssertions for tests
 - CsvHelper for CSV parsing
